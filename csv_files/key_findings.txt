@@ -1,0 +1,22 @@
+
+1. DATASET OVERVIEW
+   - Total trading records: 211,224
+   - Sentiment records: 2,644
+   - Unique traders: 32
+   - Unique symbols traded: 246
+
+2. MARKET SENTIMENT DISTRIBUTION
+   - Fear: 781 days (29.5%)
+   - Greed: 633 days (23.9%)
+   - Extreme Fear: 508 days (19.2%)
+   - Neutral: 396 days (15.0%)
+   - Extreme Greed: 326 days (12.3%)
+
+3. OVERALL TRADING PERFORMANCE
+   - Total PnL: 10296958.94
+   - Average PnL per trade: 48.7490
+   - Win rate: 41.13%
+   - Profitable trades: 86,869
+   - Losing trades: 17,539
+
+5. KEY INSIGHTS

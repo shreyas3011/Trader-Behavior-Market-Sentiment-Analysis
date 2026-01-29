@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+openpyxl
+xlrd
+jupyter
+notebook
+ipykernel
+plotly
+statsmodels
+scikit-learn
+reportlab
+fpdf2
